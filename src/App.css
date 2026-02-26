@@ -1,38 +1,231 @@
-.App {
-  text-align: center;
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+.app-wrapper > .main-header{
+    width: 100%;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
+.app-wrapper .main-header > .custom-video {
+    width: inherit;
+    position: fixed;
+}
+.app-wrapper .main-body >.nav-bar{
+    position: fixed;
+    z-index: 999;
 }
 
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
+
+.app-wrapper .main-body >.nav-bar> div> .header-menu-icon {
+    display: none;
+    margin-right: 10px;
+    color: white;
+}
+.app-wrapper .main-body >.nav-bar>div> .header-menu-icon:hover{
+    color:#666565;
 }
 
-.App-link {
-  color: #61dafb;
+
+.app-wrapper .main-body{
+    width: 100%;
+    margin-inline:auto;
+    position: absolute;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+.app-wrapper .main-body > .nav-bar{
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: nowrap;
+    height: 60px;
+    background-color: rgb(30,45,59);
+}
+
+.main-body > .nav-bar > .nav-logo > img{
+    width: 100%;
+    height: 50px;
+}
+
+.app-wrapper .main-body > .nav-bar > .out-wrapper{
+    width: inherit;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+}
+.app-wrapper .main-body > .nav-bar >div> .nav-items > ul{
+    list-style: none;
+    display: flex;
+    width: 100%;
+    height: inherit;
+    cursor: pointer;
+    color: whitesmoke;
+}
+.app-wrapper .main-body > .nav-bar >div> .nav-items-2>.close-icon{
+    color: white;
+    display: none;
+}
+.app-wrapper .main-body > .nav-bar >div> .nav-items-2>.close-icon:hover{
+    color: #302f2f;
+}
+
+.app-wrapper .main-body > .nav-bar >div> .nav-items > ul >li{
+    margin-right: 30px;
+    width: 100%;
+    height: inherit;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 1.3rem;
+}
+.app-wrapper .main-body > .nav-bar >div> .nav-items > ul >li:hover{
+    color: rgba(106, 104, 104, 0.766);
+}
+
+
+/* home */
+.app-wrapper .main-body > .home{
+    margin: 12rem;
+}
+/* services */
+.app-wrapper .main-body > .services{
+    padding-top: 30px;
+}
+
+/* about */
+.app-wrapper .main-body > .about{
+    padding-top: 40px;
+}
+/* projects */
+.app-wrapper .main-body > .projects{
+    padding-top: 40px;
+}
+/* contact */
+.app-wrapper .main-body > .contact{
+    padding-top: 20px;
+}
+
+
+/* info bar */
+
+.app-wrapper > .main-body > .info-bar{
+    width: 100%;
+    height: auto;
+    background-color: rgb(255, 204, 0);
+    position: relative;
+    padding: 20px;
+}
+.app-wrapper > .main-body > .info-bar >ul{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    list-style: none;
+    text-align: center;
+    transform: translateY(20px);
+    opacity: 0;
+}
+.app-wrapper > .main-body > .info-bar >ul >li{
+    width: 100%;
+    border-right: 1px solid #000;
+    color: rgb(15, 32, 61);
+}
+.app-wrapper > .main-body > .info-bar >ul >li:nth-last-of-type(1){
+    border-right: none;
+}
+.animate{
+    animation: show 1.7s ease forwards;
+}
+
+@keyframes show{
+    0%{opacity: 0;}
+    100%{opacity: 1; transform: translateY(0);}
+}
+
+
+
+/* projects */
+
+.app-wrapper > .main-body > .projects{
+    width: 100%;
+    height: auto;
+    position: relative;
+}
+
+.hide{
+    display: none;
+}
+.show{
+    display: block;
+}
+
+.out-wrapper{
+    display: flex;
+}
+
+
+
+@media screen and (max-width:870px) {
+
+    .app-wrapper .main-body > .nav-bar> .out-wrapper > .nav-items{
+        display: none;
+    }
+    .app-wrapper .main-body > .nav-bar> .out-wrapper > .nav-items-2{
+        width: 30%;
+        height: 685px;
+        max-height: 800px;
+        background-color: #545454d1;
+        position: absolute;
+        top: 0px;
+        right: 0;
+    }
+    .app-wrapper .main-body > .nav-bar>div > .header-menu-icon{
+        display: block;
+    }
+    .app-wrapper .main-body > .nav-bar >.out-wrapper> .nav-items-2>.close-icon{
+        display: block;
+    }
+
+    .app-wrapper .main-body > .nav-bar >.out-wrapper> .nav-items-2 > ul{
+        list-style: none;
+        display: block;
+        width: 70%;
+        margin-inline: auto;
+        height: auto;
+        cursor: pointer;
+        color: whitesmoke;
+    }
+    .app-wrapper .main-body > .nav-bar >div> .nav-items-2 > ul>li{
+        padding: 10px;
+        text-align: center;
+        border-bottom: 1px solid #fff;
+    }
+    .app-wrapper .main-body > .nav-bar >div> .nav-items-2 > ul>li:hover{
+        background-color:#302f2f ;
+        color: #fff;
+        border: none;
+    }
+
+    .app-wrapper .main-body >.nav-bar> .header-menu-icon {
+        display: block;
+    }
+    .app-wrapper .main-body > .home{
+        margin: 7rem;
+    }
+}
+
+@media screen and (max-width:400px) {
+
+    .app-wrapper > .main-body > .info-bar >ul{
+        display: block;
+        width: 100%;
+    }
+    .app-wrapper > .main-body > .info-bar >ul >li{
+        border: none;
+        border-bottom: 1px solid #000;
+    }
+    .app-wrapper > .main-body > .info-bar >ul >li:nth-last-of-type(1){
+        border: none;
+    }
 }

@@ -1,0 +1,71 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.project-wrapper{
+    width: 100%;
+    background-color: white;
+    margin-inline: auto;
+}
+
+.project-wrapper >h1{
+    width: 100%;
+    text-align: center;
+    background-color: white;
+    height: 150px;
+    font-size: 2.7rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-decoration: underline;
+    text-decoration-color: orange;
+}
+.project-wrapper > .project-pics{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: white;
+    padding-bottom: 15px;
+}
+.project-wrapper >.project-pics > div{
+    margin-right: 30px;
+    display: flex;
+    flex-direction: column;
+}
+.project-wrapper >.project-pics > div > .like-icon{
+    display: flex;
+    justify-content: space-around;
+    position: relative;
+    bottom: 30px;
+    opacity: 0;
+}
+.project-wrapper >.project-pics > div > .like-icon:hover{
+}
+
+.project-wrapper >.project-pics > div:hover{
+    transform: scale(1.02) ;
+    transition: 0.3s ;
+    opacity: 0.4;
+}
+
+.project-wrapper >.project-pics > div:hover .like-icon{
+    animation: show 1.7s ease forwards;
+}
+
+
+@keyframes show{
+    0%{opacity: 0;}
+    100%{opacity: 1; transform: translateY(0);}
+}
+
+
+@media screen and (max-width:870px) {
+    .project-wrapper > .project-pics{
+        display: block;
+    }
+    .project-wrapper >.project-pics > div{
+        margin-right: 0;
+        margin: 0 20px;
+    }
+}
