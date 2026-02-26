@@ -1,0 +1,22 @@
+{
+  "files": {
+    "main.css": "/construction-website/static/css/main.5705ca19.css",
+    "main.js": "/construction-website/static/js/main.0e29b7f9.js",
+    "static/js/453.8ab44547.chunk.js": "/construction-website/static/js/453.8ab44547.chunk.js",
+    "static/media/background-video.mp4": "/construction-website/static/media/background-video.8cd0919ac8d4dd5f8329.mp4",
+    "static/media/pic2.jpg": "/construction-website/static/media/pic2.3c911b9e027d0813a3ad.jpg",
+    "static/media/pic2.png": "/construction-website/static/media/pic2.1ae952f5f3a6ce5dc3fb.png",
+    "static/media/pic1.jpg": "/construction-website/static/media/pic1.2acc59e881eac773f550.jpg",
+    "static/media/pic4.png": "/construction-website/static/media/pic4.78f50a6ea023f4b0bc0d.png",
+    "static/media/pic3.png": "/construction-website/static/media/pic3.ee7cd4c4b4e52f8b6214.png",
+    "static/media/pic1.png": "/construction-website/static/media/pic1.8db0536bc7885a1d1c3a.png",
+    "index.html": "/construction-website/index.html",
+    "main.5705ca19.css.map": "/construction-website/static/css/main.5705ca19.css.map",
+    "main.0e29b7f9.js.map": "/construction-website/static/js/main.0e29b7f9.js.map",
+    "453.8ab44547.chunk.js.map": "/construction-website/static/js/453.8ab44547.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.5705ca19.css",
+    "static/js/main.0e29b7f9.js"
+  ]
+}
